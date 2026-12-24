@@ -20,7 +20,7 @@ Each action happens when you let go of the button.
 
 - Arduino Uno
 - 4-digit 7-segment display, common anode, 12 pins
-- 4 resistors (330 Ω to 1 kΩ), one for each digit pin
+- 4 resistors (1 kΩ), one for each digit pin
 - Push button
 - Breadboard and jumper wires
 
