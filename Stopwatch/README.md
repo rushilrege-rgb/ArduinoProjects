@@ -4,9 +4,7 @@ A one-button stopwatch built with an Arduino Uno and a 4-digit 7-segment display
 
 ## Demo
 
-[Watch the video demo](https://example.com/your-video-link)
-
-<!-- Replace the link above with your own video URL -->
+[Watch the video demo](https://drive.google.com/file/d/1sS6LurP1fZXTtzktPtGOccnE5UpZ8PND/view?usp=sharing)
 
 ## How to use it
 
